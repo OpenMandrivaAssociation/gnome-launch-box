@@ -14,6 +14,10 @@ Source1:        gnome-launch-box.desktop
 Source2:        90-gnome-launch-box.xml
 Patch0:		gnome-launch-box-0.4-fix-str-fmt.patch
 BuildRoot:	%{_tmppath}/%{name}-%{version}-%{release}-root
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:	gtk2-devel >= 2.6.0
 BuildRequires:	libgnomeui2-devel >= 2.10.0
 BuildRequires:	libglade2.0-devel >= 2.5.0
