@@ -1,6 +1,6 @@
 %define	name	gnome-launch-box
 %define version	0.4
-%define	release	%mkrel 5
+%define release	6
 
 Name:		%name
 Version:	%version
